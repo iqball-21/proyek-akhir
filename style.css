@@ -1,0 +1,251 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.smua{
+    width: 100%;
+    height: 500vh;
+}
+.img{
+    width: 70%;
+    height: 42vh;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+
+}
+.img img{
+    width: 100%;
+}
+.navbar{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+}
+.navbar-kiri{
+    width: 25%;
+    height: 5vh;
+    display: flex;
+    justify-content: ;
+    align-items: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(78, 78, 189);
+}
+.navbar-kanan{
+    width: 32%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    text-align: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.utama{
+    width: 100%;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(Screenshot\ 2026-02-26\ 143320.png);
+    background-position: center;
+}
+
+.utama-kanan{
+    width: 32%;
+    height: 42vh;
+}
+.bks-utamakanan{
+    width: 90%;
+    height: 42vh;
+}
+.judul{
+    width: 100%;
+    height: 5vh;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+
+.garis{
+    width: 72%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.buttonkiri{
+    width: 52%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+}
+.button button{
+    width: 120%;
+    height: 5vh;
+    background-color: rgb(78, 78, 189);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 7px;
+}
+.button2 button{
+    width: 120%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background: white;
+    border-radius: 7px;
+}
+.utama-kiri{
+    width: 30%;
+    height: 42vh;
+}
+.judul2{
+    width: 100%;
+    height: 10vh;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bks-utamakanan button{
+    padding: 3vh;
+}
+.judul3{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.utama2{
+    width: 100, 100, 0, 160%;
+    height: 95vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.bks-utama2{
+    width: 100%;
+    height: 61vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.utama-kiri2{
+    width: 43%;
+    height: 61vh;
+    display: flex;
+    justify-content: end;
+}
+.utama-kanan2{
+    width: 49%;
+    height: 50vh;
+}
+
+.utamawrp {
+    width: 85%;
+    height: 61vh;
+    font-size: 20px;
+}
+
+.utmawrp {
+    width: 46%;
+    height: 50vh;
+}
+.judulutama2{
+    width: 90%;
+    height: 15vh;
+}
+.judulutama2 h1{
+    font-size: 39px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.judulutama2 p{
+    color: grey;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.utmawrp button{
+    width: 50%;
+    height: 7vh;
+    border-radius: 10px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(78, 78, 189);
+    color: white;
+    
+}
+.img2{
+    width:100%;
+    height: 61vh;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+}
+.img2 img{
+    width: 100%;
+}
+.utama3{
+    width: 100%;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-utama3{
+    width: 100%;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.utama-kanan3{
+    width: 28%;
+    height: 40vh;
+}
+.ataskanan3{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(78, 78, 189);
+}
+.ataskanan3 h1{
+    font-size: 120px;
+}
+.bawahkanan3{
+    width: 100%;
+    height: 24vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bks-utama-kanan3{
+    
+}
+.utama-kiri3{
+    width: 30%;
+    height: 40vh;
+    display: flex;
+    justify-content: space-between;
+    font-size: 40px;
+}
+.utama4{
+    width: 100%;
+    height: 95vh;
+}
